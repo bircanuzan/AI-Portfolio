@@ -60,3 +60,7 @@ This repository combines professional experience summaries, independently built 
 - **[Turkish Language Evaluator](AI%20Portfolio/Turkish%20Language%20Evaluator/)** — role-aligned case creation, reference deliverable, rubric and evaluation code.
 
 All four projects are independent synthetic demonstrations, not employer assignments or live model results.
+
+## Professional AI evaluation engagement
+
+- **[Aptura UK — Project Titan: GCC Recruitment Fees, AR & Cash Reconciliation](AI%20Portfolio/Aptura%20UK%20-%20Project%20Titan%20-%20GCC%20Recruitment%20Fees%2C%20AR%20%26%20Cash%20Reconciliation/README.md)** — domain-expert AI evaluation, advanced Excel benchmark design, financial reconciliation, rubric development and reviewer-led quality assurance; successfully completed (consultant-reported). Sanitized professional experience summary, separate from independent synthetic demonstrations.
