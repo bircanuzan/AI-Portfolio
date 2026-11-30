@@ -64,3 +64,9 @@ All four projects are independent synthetic demonstrations, not employer assignm
 ## Professional AI evaluation engagement
 
 - **[Aptura UK — Project Titan: GCC Recruitment Fees, AR & Cash Reconciliation](AI%20Portfolio/Aptura%20UK%20-%20Project%20Titan%20-%20GCC%20Recruitment%20Fees%2C%20AR%20%26%20Cash%20Reconciliation/README.md)** — domain-expert AI evaluation, advanced Excel benchmark design, financial reconciliation, rubric development and reviewer-led quality assurance; successfully completed (consultant-reported). Sanitized professional experience summary, separate from independent synthetic demonstrations.
+
+## Spreadsheet AI research contributor portfolio
+
+- **[People Operations AI Research Contributor](AI%20Portfolio/People%20Operations%20AI%20Research%20Contributor/README.md)** — independent synthetic worked example, skills, tools, reference calculations and grading criteria.
+- **[Consulting AI Research Contributor](AI%20Portfolio/Consulting%20AI%20Research%20Contributor/README.md)** — independent synthetic worked example, skills, tools, reference calculations and grading criteria.
+- **[Project Management AI Research Contributor](AI%20Portfolio/Project%20Management%20AI%20Research%20Contributor/README.md)** — independent synthetic worked example, skills, tools, reference calculations and grading criteria.
