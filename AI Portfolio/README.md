@@ -60,3 +60,12 @@ This project is an independent reference blueprint and does not assert client de
 ## AI Automation — governed agent and workflow operations
 
 - **[AI Automation](AI%20Automation/)** — synthetic human-in-the-loop automation project with a runnable Python request orchestrator, eight fabricated cases, traceable approval/block rules, JSON outputs, unit tests, LLM evaluation rubric, proposed cloud agent integrations, and a comma-separated preferred-role list. No production deployment or client KPI claims.
+
+## Domain expert AI training & evaluation
+
+- **[Management Consulting Expert — AI Training & Evaluation](Management%20Consulting%20Expert%20-%20AI%20Training%20and%20Evaluation/)** — independent role-aligned benchmark and evaluation demo.
+- **[Professional Services AI Training Specialist — Task Creation & Model Evaluation](Professional%20Services%20AI%20Training%20Specialist%20-%20Task%20Creation%20and%20Model%20Evaluation/)** — independent role-aligned benchmark and evaluation demo.
+- **[Government & Public Sector AI Training Specialist — Task Creation & Model Evaluation](Government%20and%20Public%20Sector%20AI%20Training%20Specialist%20-%20Task%20Creation%20and%20Model%20Evaluation/)** — independent role-aligned benchmark and evaluation demo.
+- **[Turkish Language Evaluator](Turkish%20Language%20Evaluator/)** — independent role-aligned benchmark and evaluation demo.
+
+Each includes a fictional case, reference answer, scoring rubric, deterministic evaluator and tests. Human review and live model evaluation are not claimed.

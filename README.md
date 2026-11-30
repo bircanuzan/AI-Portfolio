@@ -51,3 +51,12 @@ This repository combines professional experience summaries, independently built 
 **Navigation-only reorganisation policy:** Existing source project locations are preserved to avoid breaking long-standing links and CI references. The nine folders supply capability-first navigation and contain new project implementations where gaps were identified.
 
 © Independent professional portfolio. Fictional/synthetic examples are labeled; no third-party affiliation is implied.
+
+## Domain expert AI training & evaluation portfolios
+
+- **[Management Consulting Expert — AI Training & Evaluation](AI%20Portfolio/Management%20Consulting%20Expert%20-%20AI%20Training%20and%20Evaluation/)** — role-aligned case creation, reference deliverable, rubric and evaluation code.
+- **[Professional Services AI Training Specialist — Task Creation & Model Evaluation](AI%20Portfolio/Professional%20Services%20AI%20Training%20Specialist%20-%20Task%20Creation%20and%20Model%20Evaluation/)** — role-aligned case creation, reference deliverable, rubric and evaluation code.
+- **[Government & Public Sector AI Training Specialist — Task Creation & Model Evaluation](AI%20Portfolio/Government%20and%20Public%20Sector%20AI%20Training%20Specialist%20-%20Task%20Creation%20and%20Model%20Evaluation/)** — role-aligned case creation, reference deliverable, rubric and evaluation code.
+- **[Turkish Language Evaluator](AI%20Portfolio/Turkish%20Language%20Evaluator/)** — role-aligned case creation, reference deliverable, rubric and evaluation code.
+
+All four projects are independent synthetic demonstrations, not employer assignments or live model results.

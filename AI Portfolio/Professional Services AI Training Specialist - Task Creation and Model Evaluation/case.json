@@ -1,0 +1,41 @@
+{
+  "scenario": "A fictional client requests a workforce report. Opening headcount 200, hires 30, exits 20; 160 staff completed a training course out of 180 eligible. Recruitment spend is AED 90,000. Calculate closing headcount, turnover using average headcount, course completion, cost per hire and flag that completion is not evidence of performance improvement.",
+  "inputs": {
+    "opening_headcount": 200,
+    "hires": 30,
+    "exits": 20,
+    "completed": 160,
+    "eligible": 180,
+    "recruitment_spend": 90000
+  },
+  "reference": {
+    "closing_headcount": 210,
+    "average_headcount": 205,
+    "turnover_pct": 9.76,
+    "completion_pct": 88.89,
+    "cost_per_hire": 3000
+  },
+  "candidates": [
+    {
+      "id": "reference_aligned",
+      "answers": {
+        "closing_headcount": 210,
+        "average_headcount": 205,
+        "turnover_pct": 9.76,
+        "completion_pct": 88.89,
+        "cost_per_hire": 3000
+      }
+    },
+    {
+      "id": "deliberately_flawed",
+      "answers": {
+        "closing_headcount": 250,
+        "average_headcount": 225,
+        "turnover_pct": 10,
+        "completion_pct": 80,
+        "cost_per_hire": 4500
+      }
+    }
+  ],
+  "critical_field": null
+}

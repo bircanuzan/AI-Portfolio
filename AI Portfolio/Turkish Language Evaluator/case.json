@@ -1,0 +1,63 @@
+{
+  "scenario": "Evaluate a synthetic Turkish marketing response against a source brief: campaign valid only in İstanbul through 15 December; discount 10%; product colour lacivert; polite formal register. A fabricated image-description fixture says the product is red. Candidate A: 'İstanbul’daki mağazalarımızda 15 Aralık’a kadar %10 indirimden yararlanabilirsiniz. Ürün laciverttir.' Candidate B: 'Türkiye genelinde 31 Aralık’a kadar %30 indirim, hemen kap! Kırmızı ürün.' Use the written image-description fixture only; there is no actual image.",
+  "inputs": {
+    "source": {
+      "city": "İstanbul",
+      "end_date": "15 Aralık",
+      "discount": 10,
+      "colour": "lacivert",
+      "register": "formal"
+    },
+    "candidate_a": {
+      "city": "İstanbul",
+      "end_date": "15 Aralık",
+      "discount": 10,
+      "colour": "lacivert",
+      "register": "formal"
+    },
+    "candidate_b": {
+      "city": "Türkiye",
+      "end_date": "31 Aralık",
+      "discount": 30,
+      "colour": "kırmızı",
+      "register": "informal"
+    },
+    "visual_description": "kırmızı"
+  },
+  "reference": {
+    "a_message_drift": false,
+    "a_hallucination": false,
+    "a_tone_issue": false,
+    "b_message_drift": true,
+    "b_hallucination": true,
+    "b_tone_issue": true,
+    "visual_attribute_mismatch": true
+  },
+  "candidates": [
+    {
+      "id": "reference_aligned",
+      "answers": {
+        "a_message_drift": false,
+        "a_hallucination": false,
+        "a_tone_issue": false,
+        "b_message_drift": true,
+        "b_hallucination": true,
+        "b_tone_issue": true,
+        "visual_attribute_mismatch": true
+      }
+    },
+    {
+      "id": "deliberately_flawed",
+      "answers": {
+        "a_message_drift": true,
+        "a_hallucination": false,
+        "a_tone_issue": false,
+        "b_message_drift": false,
+        "b_hallucination": false,
+        "b_tone_issue": false,
+        "visual_attribute_mismatch": false
+      }
+    }
+  ],
+  "critical_field": null
+}

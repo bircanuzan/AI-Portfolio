@@ -1,0 +1,46 @@
+{
+  "scenario": "A fictional enterprise learning provider has 1,200 midmarket and 300 enterprise prospects; 100 are counted in both segments. Assume 10% conversion across unique prospects, $2,000 annual price, $800 annual variable cost per account and $120,000 fixed cost. Recommend whether to launch, and stress-test conversion at 6%.",
+  "inputs": {
+    "midmarket": 1200,
+    "enterprise": 300,
+    "overlap": 100,
+    "conversion": 0.1,
+    "stress_conversion": 0.06,
+    "price": 2000,
+    "variable_cost": 800,
+    "fixed_cost": 120000
+  },
+  "reference": {
+    "unique_prospects": 1400,
+    "customers": 140,
+    "revenue": 280000,
+    "profit": 48000,
+    "stress_profit": -19200,
+    "break_even_customers": 100
+  },
+  "candidates": [
+    {
+      "id": "reference_aligned",
+      "answers": {
+        "unique_prospects": 1400,
+        "customers": 140,
+        "revenue": 280000,
+        "profit": 48000,
+        "stress_profit": -19200,
+        "break_even_customers": 100
+      }
+    },
+    {
+      "id": "deliberately_flawed",
+      "answers": {
+        "unique_prospects": 1500,
+        "customers": 150,
+        "revenue": 300000,
+        "profit": 60000,
+        "stress_profit": 0,
+        "break_even_customers": 60
+      }
+    }
+  ],
+  "critical_field": null
+}
