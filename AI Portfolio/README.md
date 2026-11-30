@@ -69,3 +69,7 @@ This project is an independent reference blueprint and does not assert client de
 - **[Turkish Language Evaluator](Turkish%20Language%20Evaluator/)** — independent role-aligned benchmark and evaluation demo.
 
 Each includes a fictional case, reference answer, scoring rubric, deterministic evaluator and tests. Human review and live model evaluation are not claimed.
+
+## Professional AI evaluation engagement
+
+- **[Aptura UK — Project Titan: GCC Recruitment Fees, AR & Cash Reconciliation](Aptura%20UK%20-%20Project%20Titan%20-%20GCC%20Recruitment%20Fees%2C%20AR%20%26%20Cash%20Reconciliation/README.md)** — domain-expert AI evaluation, advanced Excel benchmark design, financial reconciliation, rubric development and reviewer-led quality assurance; successfully completed (consultant-reported). Sanitized professional experience summary, separate from independent synthetic demonstrations.
