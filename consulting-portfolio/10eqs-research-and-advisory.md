@@ -4,7 +4,7 @@ Synthetic case examples. No confidential client data, completed client engagemen
 ## Market entry and go-to-market research
 Scope: evaluate a hypothetical enterprise technology provider's GCC expansion. Build source register (date, publisher, geography, metric, limitation), buyer segmentation and channel map. Interview guide: current pain, alternatives, procurement owner, budget process, adoption barriers. Score markets using demand (30%), access (20%), fit (20%), competition (15%) and regulatory feasibility (15%). Treat all scores as provisional until triangulated.
 ## Competitive intelligence and vendor benchmarking
-Compare four anonymised HCM/AI vendors using workflow coverage 25%, integration 20%, governance 25%, adoption 15%, total cost 15%. Example A scores [4,3,5,3,2] = 3.65; B [3,4,3,4,4] = 3.50. Record source and confidence per score, run sensitivity analysis, do not claim vendor superiority without validation.
+Compare four anonymised HCM/AI vendors using workflow coverage 25%, integration 20%, governance 25%, adoption 15%, total cost 15%. Example A scores [4,3,5,3,2] = 3.60; B [3,4,3,4,4] = 3.50. Record source and confidence per score, run sensitivity analysis, do not claim vendor superiority without validation.
 ## Expert interview design and insight synthesis
 Recruit experts with recent functional experience and screen conflicts. Obtain consent, avoid confidential information, label statements as opinion or observed evidence. Code interviews against buyer pain, adoption, cost, operating model and risks. Triangulate with public evidence; document contradictory views rather than averaging incompatible samples. Deliver a decision memo with evidence, confidence and next steps.
 ## Workforce and operating-model transformation
