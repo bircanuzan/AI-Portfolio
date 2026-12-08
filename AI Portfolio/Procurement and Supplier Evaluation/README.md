@@ -11,7 +11,7 @@ A fictional enterprise needs 1,000 support hours per month for 12 months. RFP re
 | B | 39,000 | 48,000 | Pass | 3 | 4 | 3 |
 | C | 35,000 | 12,000 | Missing | 5 | 5 | 4 |
 
-Annual TCO = monthly base × 12 + setup. A = $524,000; B = $516,000; C = $432,000 but ineligible pending evidence. Normalize price only among eligible bids: cheapest eligible TCO / bidder TCO × 100. Weight cost 40%, quality 25%, delivery 20%, governance 15%. A = 94.39 (39.39 + 20 + 16 + 15); B = 80 (40 + 15 + 16 + 9). Recommend A subject to approval and contract diligence; B is $8,000 cheaper, so document the trade-off rather than claiming savings.
+Annual TCO = monthly base × 12 + setup. A = $524,000; B = $516,000; C = $432,000 but ineligible pending evidence. Normalize price only among eligible bids: cheapest eligible TCO / bidder TCO × 100. Weight cost 40%, quality 25%, delivery 20%, governance 15%. A = 90.39 (39.39 + 20 + 16 + 15); B = 80 (40 + 15 + 16 + 9). Recommend A subject to approval and contract diligence; B is $8,000 cheaper, so document the trade-off rather than claiming savings.
 
 ## Contract and SLA checklist
 - Define availability denominator, exclusions, reporting period and evidence owner.
