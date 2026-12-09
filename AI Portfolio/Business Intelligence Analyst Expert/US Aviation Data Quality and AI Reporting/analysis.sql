@@ -1,0 +1,7 @@
+-- SQLite. Published Delta Air Lines 2025 Form 10-K data. USD and distance in millions.
+CREATE TABLE annual(year INTEGER PRIMARY KEY, revenue INTEGER NOT NULL, expense INTEGER NOT NULL, operating_income INTEGER NOT NULL, adjusted_revenue INTEGER NOT NULL, passenger_revenue INTEGER NOT NULL, rpm INTEGER NOT NULL, asm INTEGER NOT NULL CHECK(asm>0), CHECK(rpm BETWEEN 0 AND asm), CHECK(revenue-expense=operating_income));
+INSERT INTO annual VALUES (2024,61643,55648,5995,57001,50894,246145,288394),(2025,63364,57542,5822,58287,51768,249578,298045);
+CREATE VIEW metrics AS SELECT year,revenue,operating_income,adjusted_revenue,100.0*operating_income/revenue AS margin_pct,100.0*rpm/asm AS load_factor_pct,100.0*passenger_revenue/asm AS prasm_cents,100.0*revenue/asm AS trasm_cents,100.0*expense/asm AS casm_cents FROM annual;
+SELECT * FROM metrics ORDER BY year;
+WITH c AS (SELECT *,LAG(revenue) OVER(ORDER BY year) AS prior_revenue,LAG(operating_income) OVER(ORDER BY year) AS prior_income,LAG(margin_pct) OVER(ORDER BY year) AS prior_margin,LAG(load_factor_pct) OVER(ORDER BY year) AS prior_load FROM metrics)
+SELECT year,ROUND(100.0*(revenue-prior_revenue)/NULLIF(prior_revenue,0),2) AS revenue_growth_pct,operating_income-prior_income AS operating_income_change_usd_m,ROUND(margin_pct-prior_margin,2) AS margin_change_pp,ROUND(load_factor_pct-prior_load,2) AS load_change_pp FROM c WHERE prior_revenue IS NOT NULL;
