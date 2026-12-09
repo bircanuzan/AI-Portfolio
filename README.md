@@ -70,3 +70,7 @@ All four projects are independent synthetic demonstrations, not employer assignm
 - **[People Operations AI Research Contributor](AI%20Portfolio/People%20Operations%20AI%20Research%20Contributor/README.md)** — independent synthetic worked example, skills, tools, reference calculations and grading criteria.
 - **[Consulting AI Research Contributor](AI%20Portfolio/Consulting%20AI%20Research%20Contributor/README.md)** — independent synthetic worked example, skills, tools, reference calculations and grading criteria.
 - **[Project Management AI Research Contributor](AI%20Portfolio/Project%20Management%20AI%20Research%20Contributor/README.md)** — independent synthetic worked example, skills, tools, reference calculations and grading criteria.
+
+## Business Intelligence Analyst Expert
+
+- [Retail Banking Commercial Performance — SQL and BI](AI%20Portfolio/Business%20Intelligence%20Analyst%20Expert/Retail%20Banking%20Commercial%20Performance/README.md) — synthetic SQL fixture, Power BI design, KPI validation and executive recommendations.
