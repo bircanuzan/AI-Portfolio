@@ -1,0 +1,9 @@
+metric,candidate,reference,pass,corrected,corrected_pass
+revenue_2025_usd_m,58287,63364.00,false,63364.00,true
+operating_income_2025_usd_m,5822,5822.00,true,5822.00,true
+revenue_growth_pct,2.79,2.79,true,2.79,true
+margin_2025_pct,9.19,9.19,true,9.19,true
+margin_change_pp,-5.53,-0.54,false,-0.54,true
+load_factor_2025_pct,119.42,83.74,false,83.74,true
+prasm_2025_cents,17.37,17.37,true,17.37,true
+operating_income_change_usd_m,173,-173.00,false,-173.00,true
