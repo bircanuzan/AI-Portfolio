@@ -1,0 +1,9 @@
+metric,definition,unit,scope,validation
+Operating revenue,GAAP operating revenue,USD million,Consolidated annual,Do not substitute adjusted revenue
+Operating income,GAAP revenue minus GAAP operating expense,USD million,Consolidated annual,Reconcile arithmetic to published income
+Operating margin,Operating income divided by operating revenue times 100,percent,Consolidated annual,Denominator must be GAAP revenue
+Revenue growth,(current revenue minus prior revenue) divided by prior revenue times 100,percent,Same annual scope,Prior period must exist
+Margin movement,Current margin minus prior margin,percentage points,Same annual scope,Do not report relative change as points
+Passenger load factor,Revenue passenger miles divided by available seat miles times 100,percent,Consolidated operating statistics,Between zero and 100
+PRASM,Passenger revenue divided by available seat miles times 100,US cents per ASM,Consolidated operating statistics,Do not use total revenue
+Operating income movement,Current operating income minus prior operating income,USD million,Same annual scope,Preserve direction
