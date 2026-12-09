@@ -76,3 +76,5 @@ All four projects are independent synthetic demonstrations, not employer assignm
 - [Retail Banking Commercial Performance — SQL and BI](AI%20Portfolio/Business%20Intelligence%20Analyst%20Expert/Retail%20Banking%20Commercial%20Performance/README.md) — synthetic SQL fixture, Power BI design, KPI validation and executive recommendations.
 
 - [European Logistics KPI Reporting and Self-Service Analytics](AI%20Portfolio/Business%20Intelligence%20Analyst%20Expert/European%20Logistics%20KPI%20Reporting%20and%20Self%20Service%20Analytics/README.md) — public financial data, refresh validation and browser-based self-service KPI reports.
+
+- [US Aviation Data Quality and AI Reporting](AI%20Portfolio/Business%20Intelligence%20Analyst%20Expert/US%20Aviation%20Data%20Quality%20and%20AI%20Reporting/README.md) — published financial data, SQL validation, metric glossary and controlled AI reporting evaluation.
