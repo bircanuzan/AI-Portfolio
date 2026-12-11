@@ -1,0 +1,6 @@
+Case ID,Type,Task,Due,Status,Owner,Approval
+G-001,Onboarding,Confirm signed contract,2026-12-10,Open,HR,Pending
+G-002,Payroll,Verify approved payroll change,2026-12-15,Blocked,Finance,Pending
+G-003,Offboarding,Confirm access removal,2026-12-10,Closed,IT,Pending
+G-004,Onboarding,Orientation complete,2026-12-09,Closed,HR,Approved
+G-005,Contractor,Verify agreement expiry,,Open,HR,Pending
