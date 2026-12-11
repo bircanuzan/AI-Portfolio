@@ -1,0 +1,5 @@
+Employee ID,Type,Task,Stage,Owner,Due,Evidence,Approval
+P-001,Onboarding,Verify signed agreement,In progress,HR,2026-12-14,,Pending
+P-002,Onboarding,Confirm orientation,Closed,HR,2026-12-10,DEMO-ORIENT-02,Approved
+P-003,Offboarding,Revoke application access,In progress,IT,2026-12-15,,Pending
+P-004,Onboarding,Resolve missing payroll eligibility,Blocked,Finance,2026-12-14,,Pending
