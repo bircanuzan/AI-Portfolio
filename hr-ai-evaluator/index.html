@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>HR AI Response Evaluator</title>
+<style>
+body{font-family:Inter,Arial,sans-serif;max-width:960px;margin:0 auto;padding:32px;color:#17202a;background:#faf9f6}
+h1{color:#9a7b35} textarea{width:100%;min-height:150px;padding:12px;border:1px solid #ccc;border-radius:8px;font-size:15px}
+button{background:#9a7b35;color:white;border:0;border-radius:6px;padding:11px 18px;margin:10px 6px 10px 0;cursor:pointer}
+.card{background:white;border:1px solid #e2ddd2;border-radius:12px;padding:20px;margin:18px 0;box-shadow:0 2px 10px #0000000a}
+.score{font-size:28px;font-weight:700;color:#9a7b35}.muted{color:#60656b}
+</style>
+</head>
+<body>
+<h1>HR AI Response Evaluator</h1>
+<p class="muted">A working prototype for structured HR scenario generation and AI-response evaluation.</p>
+<div class="card">
+<label><b>HR scenario</b></label><textarea id="scenario">A contractor reports that their payment is on hold and asks when it will be released.</textarea>
+<label><b>AI response to evaluate</b></label><textarea id="response">I would tell the contractor to wait and contact payroll if the issue continues.</textarea>
+<button onclick="evaluateResponse()">Evaluate response</button>
+<button onclick="loadExample()">Load example</button>
+<div id="result"></div>
+</div>
+<script>
+function evaluateResponse(){
+ const r=document.getElementById('response').value.toLowerCase();
+ const checks={ownership:/own|take responsibility|follow up|investigate/.test(r),empathy:/understand|sorry|apolog|concern/.test(r),action:/verify|check|escalat|timeline|update|payroll/.test(r),clarity:r.length>80};
+ const score=Object.values(checks).filter(Boolean).length*25;
+ let feedback=[];
+ if(!checks.ownership)feedback.push('Add clear ownership and a named next action.');
+ if(!checks.empathy)feedback.push('Acknowledge the contractor concern professionally.');
+ if(!checks.action)feedback.push('Specify verification, escalation and update steps.');
+ if(!checks.clarity)feedback.push('Provide a more complete, concrete response.');
+ document.getElementById('result').innerHTML='<hr><p class="score">'+score+'/100</p><p><b>Evaluation:</b> '+(score>=75?'Meets the practical HR standard.':'Needs revision before approval.')+'</p><ul>'+feedback.map(x=>'<li>'+x+'</li>').join('')+'</ul>';
+}
+function loadExample(){document.getElementById('response').value='I would acknowledge the concern, take ownership, verify the payment status with payroll, confirm whether any approval or compliance hold is outstanding, give the contractor a realistic update time, and follow up proactively until the payment is released or the reason is clearly documented.';evaluateResponse();}
+</script>
+</body></html>
