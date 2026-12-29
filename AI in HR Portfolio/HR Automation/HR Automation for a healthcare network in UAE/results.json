@@ -1,0 +1,6 @@
+{
+  "test_cases": 8,
+  "routing_accuracy_pct": 100.0,
+  "human_review_cases": 5,
+  "modeled_touch_time_reduction_pct": 26.2
+}
