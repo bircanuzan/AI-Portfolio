@@ -1,0 +1,8 @@
+{
+  "input_events": 6,
+  "unique_cases": 5,
+  "duplicate_events_suppressed": 1,
+  "exceptions_escalated": 3,
+  "ready_cases": 2,
+  "decision_test_accuracy_pct": 100
+}
