@@ -1,0 +1,7 @@
+{
+  "baseline_days": 16,
+  "future_state_days": 10,
+  "modeled_cycle_reduction_pct": 37.5,
+  "blocked_incomplete_cases": 3,
+  "test_cases": 4
+}
