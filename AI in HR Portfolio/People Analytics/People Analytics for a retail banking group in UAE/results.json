@@ -1,0 +1,40 @@
+{
+  "opening_headcount": 800,
+  "closing_headcount": 846,
+  "exits": 57,
+  "attrition_pct": 6.93,
+  "department_metrics": [
+    {
+      "department": "Retail",
+      "opening": 320,
+      "hires": 40,
+      "exits": 32,
+      "closing": 328,
+      "attrition_pct": 9.88
+    },
+    {
+      "department": "Operations",
+      "opening": 180,
+      "hires": 18,
+      "exits": 9,
+      "closing": 189,
+      "attrition_pct": 4.88
+    },
+    {
+      "department": "Risk",
+      "opening": 100,
+      "hires": 10,
+      "exits": 4,
+      "closing": 106,
+      "attrition_pct": 3.88
+    },
+    {
+      "department": "Technology",
+      "opening": 200,
+      "hires": 35,
+      "exits": 12,
+      "closing": 223,
+      "attrition_pct": 5.67
+    }
+  ]
+}
