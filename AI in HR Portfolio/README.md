@@ -24,3 +24,11 @@ This portfolio remains separate from the nine enterprise-wide AI capability cate
 [All nine enterprise AI capability categories](../AI%20Portfolio/README.md) · [Repository home](../)
 
 **Evidence boundary:** Synthetic demonstrations and designs are distinct from documented employment experience. No HR client production deployment is implied.
+
+## HR transformation, people analytics and automation case studies
+
+- [HR Transformation](HR%20Transformation/) — government manufacturing and oil and gas supplier scenarios.
+- [People Analytics](People%20Analytics/) — retail banking and aviation services analytics.
+- [HR Automation](HR%20Automation/) — healthcare service routing and logistics onboarding controls.
+
+Six independent synthetic case studies with Python/SQL implementations and reproducible modeled metrics; no real client delivery or production deployment is claimed.
